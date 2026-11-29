@@ -33,14 +33,14 @@ Kept the mark’s existing neon and trail colours. Added chrome and a warm paper
 
 | Role | Value | Use |
 | --- | --- | --- |
-| Ink | `#0e0d0b` | Stunt sections, header, contact |
+| Ink | `#11090c` | Stunt sections, header, contact |
 | Paper | `#f3efe6` | AgentOS, the practice, pricing, FAQ |
 | Ink text | `#f4f1ea` | Text on ink |
 | Paper text | `#1c1914` | Text on paper |
 | Muted, on ink | `#b7b1a6` | Secondary sentences |
 | Muted, on paper | `#5c564c` | Secondary sentences |
-| Neon | `#d6ff3f` | The one loud colour: buttons, the word that matters |
-| Neon deep | `#c6f432` | The existing mark colour |
+| Neon | `#ff4b9a` | The eye on the badge, the buttons, the loud headline |
+| Plate | `#a11d34` | The crimson field behind the gear |
 | Trail | `#38d9a9` | The existing trail stroke in the logo only |
 | Chrome | `#ffffff` → `#aeb8c6` | One metallic line in the hero, and the logo’s inner stroke |
 | Notice | `#ffb020` | The staging bar and TODO marks only |
@@ -62,7 +62,7 @@ No purple-blue glow, no floating gradient blobs, no stock 3D shapes.
 - Edits are 9:16. On a phone they are a sideways row with the next tile peeking, so three full-height videos are not stacked into a tunnel. From 1000px they sit in three columns, the middle one lower, the third one between them.
 - Section numbers are large outlined figures, not icon circles.
 - A light grain tile sits in the ink background only. The paper sections stay flat so the type stays easy to read. The grain does not cover the video, and it is not a haze.
-- The logo is the mark already drawn in the header of the previous page (shell, inner stroke, trail, dot). It is now a file, used at the top left, again in the hero, and as the favicon. Strokes use the neon and a chrome gradient. Nothing new was invented, and there is no leaf.
+- The logo is the badge from today’s stunt films: a chrome gear for the shell, a snail neck, a neon eye, three stars, on a crimson plate. It is `assets/logo.svg`, used top-left, again in the hero, and as the favicon. The page accent follows that neon eye. There is no leaf.
 
 ## Page flow
 

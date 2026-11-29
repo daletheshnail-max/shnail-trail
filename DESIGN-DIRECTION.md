@@ -71,7 +71,7 @@ No purple-blue glow, no floating gradient blobs, no stock 3D shapes.
 3. AgentOS, on paper: what the build is, founding clients, no results yet, a demo placeholder, “Book a build call”.
 4. Follow the sends, one link to Instagram. No live feed.
 5. The practice, then how approval works, then the existing prices, then proof and FAQ.
-6. Contact: “Want edits like this for your brand?” The buttons above land here. There is still no email or booking link in the repo, so the block is marked TODO.
+6. Contact: “Want edits like this for your brand?” Book, edits and build buttons open WhatsApp chat with Dale at +27 71 427 0658. Email, the privacy notice and the terms stay marked TODO.
 
 ## What this page refuses
 

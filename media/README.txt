@@ -1,14 +1,21 @@
 Public showcase media
 =====================
 
-Stills are inlined in index.html (data URIs) so the draft branch shows them
-without binary uploads.
+Stills live here as files (they used to be inlined in index.html):
 
-The reel file should also live here as:
-  dale-reel-wheelie.mp4   (web encode, 720x1280, 4.5s, ~703 KB)
+  dale-reel-poster.jpg
+  dale-ad-post.jpg
+  approvals-daily.jpg
 
-A ready copy is on the box:
-  /workspace/shnail-trail-showcase-20261128/site/media/dale-reel-wheelie.mp4
+The older wheelie reel is:
 
-The same folder also has the source JPEGs if we later switch off data URIs:
-  dale-reel-poster.jpg, dale-ad-post.jpg, approvals-daily.jpg, agentos-dashboard.jpg
+  dale-reel-wheelie.mp4
+
+It has its own audio track and uses browser controls. It does not autoplay.
+
+The new vertical edits are not in this folder. They are muted H.264 files
+under assets/video/, each with a poster JPG.
+
+The old dashboard still (a voice-assistant screen) is intentionally not in
+this tree. That mode is not part of the offer. It remains in the history of
+main if it is ever needed for reference.
